@@ -1,0 +1,19 @@
+<h1>Статьи</h1>
+
+<a href="/create/">Добавить статью</a>
+
+<hr>
+
+{% for article in articles %}
+
+<h2>{{ article.title }}</h2>
+
+<p>{{ article.date }}</p>
+
+<a href="/article/{{ article.id }}/">Открыть</a>
+
+<hr>
+
+{% endfor %}
+
+

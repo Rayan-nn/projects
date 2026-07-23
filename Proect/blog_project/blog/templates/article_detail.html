@@ -1,0 +1,14 @@
+<h1>{{ article.title }}</h1>
+
+<p>{{ article.text }}</p>
+
+<p>{{ article.author }}</p>
+
+<p>{{ article.date }}</p>
+
+{% if user == article.author %}
+<a href="/edit/{{ article.id }}/">Редактировать</a>
+<a href="/delete/{{ article.id }}/">Удалить</a>
+{% endif %}
+
+
